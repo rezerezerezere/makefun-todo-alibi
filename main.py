@@ -1,4 +1,4 @@
-# One line of alibi for a TODO comment left behind in 2024.
+# The TODO survives every upgrade; this program just reads out its alibi.
 import os
 
 here = os.path.dirname(os.path.abspath(__file__))
